@@ -328,6 +328,7 @@ MonoBehaviour:
   - {fileID: 851062197740909732, guid: 8773e71c402a01741b7cf6d20267752a, type: 3}
   - {fileID: 851062197740909732, guid: b9628a48c21aec946bef559623297760, type: 3}
   - {fileID: 851062197740909732, guid: 83049f9b717624f49ba5dbeb9b928e8f, type: 3}
+  - {fileID: 851062197740909732, guid: 5cdeaa122b32f4740873bae818c08f33, type: 3}
   dropChance: 1
   speed: 3
   moveDirection: {x: 0, y: -1}

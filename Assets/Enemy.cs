@@ -35,13 +35,13 @@ public class Enemy : MonoBehaviour
     [Header("Loot")]
     public GameObject[] powerUpPrefabs;
     [Range(0f, 1f)] 
-    public float dropChance = 100f; 
+    [HideInInspector] public float dropChance = 40f; 
 
     [Header("Movement & Stats")]
-    public float speed = 1.7f;
+    public float speed = 1.6f;
     public Vector2 moveDirection = Vector2.down; 
     
-    // --- NEW: MOVEMENT TRACKING VARIABLES ---
+    
     public EnemyMovementStyle movementStyle = EnemyMovementStyle.Basic;
     [HideInInspector] public bool lockMovementStyle = false; 
     

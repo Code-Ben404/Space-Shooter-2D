@@ -38,15 +38,7 @@ public class GameManager : MonoBehaviour
 
     void Update()
     {
-        // Listen for the 'R' key to restart the game, but only if the Game Over state is active
-        if (isGameOver && Input.GetKeyDown(KeyCode.R))
-        {
-            // Unfreeze the game before restarting so it doesn't reload stuck
-            Time.timeScale = 1f; 
-            
-            // Reloads the current active scene
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-        }
+ 
     }
 
     public void AddScore(int amount)
@@ -140,5 +132,17 @@ public class GameManager : MonoBehaviour
         }
 
         if (AudioManager.Instance != null) AudioManager.Instance.PlayGameOver();
+    }
+
+    public void RestartLevel()
+    {
+        // Unfreeze time before reloading!
+        Time.timeScale = 1f; 
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex); 
+    }
+
+    public void LoadMainMenu()
+    {
+        SceneManager.LoadScene(0); 
     }
 }
